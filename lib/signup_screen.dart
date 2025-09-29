@@ -183,6 +183,7 @@ class _SignupScreenState extends State<SignupScreen>{
 
             GestureDetector(
               onTap: (){
+              
                 print("tap to new screen");
               },
               child: const Text('Forget password?',
@@ -193,16 +194,8 @@ class _SignupScreenState extends State<SignupScreen>{
 
 
               Spacer(flex: 20,),
-           // SizedBox(height: 300, width: 60,),
-
             const Text("Don't have account?",style:TextStyle(fontSize: 20,fontWeight: FontWeight.bold),),
-            // TextField(
-            //   onChanged: (text){
-            //     print("hello");
-            //   },
-            // )
-            //     ),
-
+    
             InkWell(child:Text('Login', 
             selectionColor: Colors.blue,
             style: TextStyle(fontSize: 30, color: Colors.blue),),onTap: (){
